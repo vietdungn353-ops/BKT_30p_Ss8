@@ -1,0 +1,46 @@
+
+.header{
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(9, 31, 231);
+    color: white;
+    text-align: center;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+.avn{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: rgb(147, 140, 236);
+    padding-top: 15px;
+    height: 40px;
+    border-radius: 20px;
+    margin: 20px;
+}
+.body1{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: white;
+    border-radius: 20px;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+.body2{
+    background-color: rgb(98, 238, 238);
+    border-radius: 20px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+.footer{
+    text-align: center;
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.avn button:hover{
+    background-color: #0284c7;
+    color: white;
+    font-family: Arial, sans-serif;
+}
